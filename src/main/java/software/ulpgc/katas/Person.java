@@ -19,4 +19,13 @@ public class Person {
     public LocalDate getBirthday() {
         return birthday;
     }
+
+    public int getAge(){
+        return  toYears(LocalDate.now().toEpochDay() - birthday.toEpochDay());
+    }
+
+    public static final double DAYS_PER_YEAR = 365.25;
+    private int toYears(long days) {
+        return (int) (days / DAYS_PER_YEAR);
+    }
 }
