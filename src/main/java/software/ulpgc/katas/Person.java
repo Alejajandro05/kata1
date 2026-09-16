@@ -12,7 +12,7 @@ public class Person {
         this.birthday = birthday;
     }
 
-    public String getName() {
+    public String name() {
         return name;
     }
 
@@ -20,7 +20,7 @@ public class Person {
         return birthday;
     }
 
-    public int getAge(){
+    public int age(){
         return  toYears(LocalDate.now().toEpochDay() - birthday.toEpochDay());
     }
 
