@@ -1,11 +1,14 @@
 package software.ulpgc.katas;
 
-import java.time.LocalDate;
+import java.util.List;
 
 public class Main {
     public static void main(String[] args) {
-        Person lucia = new Person("Lucía", LocalDate.of(2005, 10, 24));
-        System.out.println(lucia);
-        System.out.println(lucia.name() + " tiene " + lucia.age() + " años.");
+        Student student = new Student("Alejandro", List.of(7.5, 8.0, 6.5));
+        System.out.println(student);
+        System.out.printf("%s tiene una media de %.2f (%s)%n",
+                student.getName(),
+                student.calculateAverage(),
+                student.isPassed() ? "Aprobado" : "Suspenso");
     }
 }

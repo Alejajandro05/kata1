@@ -1,0 +1,10 @@
+# Compilados y Maven
+target/
+out/
+build/
+*.class
+*.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
