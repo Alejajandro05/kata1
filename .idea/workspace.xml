@@ -22,81 +22,81 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Alejajandro05"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Alejajandro05&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Alejajandro05/kata1",
-    "accountId": "a3bddc31-9d55-4c9a-8351-b76491464717"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Alejajandro05/kata1&quot;,
+    &quot;accountId&quot;: &quot;a3bddc31-9d55-4c9a-8351-b76491464717&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.001663612442775" />
-      <entry key="MS500" value="1.811591106195701" />
-      <entry key="S2" value="7.0863163085648315" />
-      <entry key="S5" value="14.644075072280474" />
-      <entry key="S10" value="23.421815284105826" />
-      <entry key="S30" value="39.733197133045074" />
-      <entry key="S60" value="54.51983995180587" />
-      <entry key="M2" value="79.71516703768891" />
-      <entry key="M5" value="125.96145783847017" />
-      <entry key="M10" value="164.35024468378705" />
-      <entry key="M15" value="185.10169271539272" />
-      <entry key="M30" value="213.6472468621287" />
-      <entry key="H1" value="232.28069299580724" />
-      <entry key="H2" value="243.05873959621178" />
-      <entry key="H4" value="248.87388336917485" />
-      <entry key="D1" value="253.95646488387496" />
-      <entry key="W1" value="254.85035968821205" />
+      <entry key="MS100" value="1.0009198973099032" />
+      <entry key="MS500" value="1.973599888714581" />
+      <entry key="S2" value="8.18708399549428" />
+      <entry key="S5" value="12.90329724823358" />
+      <entry key="S10" value="15.626217072521074" />
+      <entry key="S30" value="30.918521688528433" />
+      <entry key="S60" value="57.052013071677884" />
+      <entry key="M2" value="95.85599226972725" />
+      <entry key="M5" value="159.73409260919067" />
+      <entry key="M10" value="209.11991726673162" />
+      <entry key="M15" value="234.98246937176793" />
+      <entry key="M30" value="269.97550295590185" />
+      <entry key="H1" value="292.5839351784117" />
+      <entry key="H2" value="305.60623274837457" />
+      <entry key="H4" value="312.6195677112271" />
+      <entry key="D1" value="318.74332667513204" />
+      <entry key="W1" value="319.81980875050573" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="5.127190830273438E-109" />
-      <entry key="S5" value="4.864612799325431E-44" />
-      <entry key="S10" value="2.3836642634247293E-22" />
-      <entry key="S30" value="8.683941647258904E-8" />
-      <entry key="S60" value="4.0842076918584766E-4" />
-      <entry key="M2" value="0.02843133890292036" />
-      <entry key="M5" value="0.36440683955292774" />
-      <entry key="M10" value="0.853525138645467" />
-      <entry key="M15" value="1.1336189698458936" />
-      <entry key="M30" value="1.5056995827740267" />
-      <entry key="H1" value="1.7353281335419135" />
-      <entry key="H2" value="1.8629670038187125" />
-      <entry key="H4" value="1.930267149242711" />
-      <entry key="D1" value="1.9882052250713884" />
-      <entry key="W1" value="1.998310755365509" />
+      <entry key="S2" value="9.91877478673739E-123" />
+      <entry key="S5" value="1.5910348669607137E-49" />
+      <entry key="S10" value="4.310828991716115E-25" />
+      <entry key="S30" value="1.0580076299292584E-8" />
+      <entry key="S60" value="1.4255871448583425E-4" />
+      <entry key="M2" value="0.01679733129721801" />
+      <entry key="M5" value="0.2952321912788546" />
+      <entry key="M10" value="0.7682541447350089" />
+      <entry key="M15" value="1.0568000735654608" />
+      <entry key="M30" value="1.453788386207212" />
+      <entry key="H1" value="1.7051517702492607" />
+      <entry key="H2" value="1.8466980013727108" />
+      <entry key="H4" value="1.9218203054612724" />
+      <entry key="D1" value="1.9867525105909964" />
+      <entry key="W1" value="1.9981021045545897" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.006443121136631082" />
-      <entry key="MS500" value="1.1524868685408887" />
-      <entry key="S2" value="6.835118134052227" />
-      <entry key="S5" value="14.509742221131727" />
-      <entry key="S10" value="23.333307180942878" />
-      <entry key="S30" value="39.68908786002988" />
-      <entry key="S60" value="54.4930117195965" />
-      <entry key="M2" value="79.725567768865" />
-      <entry key="M5" value="126.31265201124283" />
-      <entry key="M10" value="165.19359388187698" />
-      <entry key="M15" value="186.22714138112028" />
-      <entry key="M30" value="215.14789593225535" />
-      <entry key="H1" value="234.01318182329817" />
-      <entry key="H2" value="244.9201966482343" />
-      <entry key="H4" value="250.8033712785028" />
-      <entry key="D1" value="255.94453671074874" />
-      <entry key="W1" value="256.8486512982661" />
+      <entry key="MS100" value="0.0025841184150119855" />
+      <entry key="MS500" value="1.249010536974981" />
+      <entry key="S2" value="7.904836914799725" />
+      <entry key="S5" value="12.776945426290538" />
+      <entry key="S10" value="15.558294740205639" />
+      <entry key="S30" value="30.873764658685698" />
+      <entry key="S60" value="57.01216429796542" />
+      <entry key="M2" value="95.84199592240273" />
+      <entry key="M5" value="160.00893416439484" />
+      <entry key="M10" value="209.87384915648747" />
+      <entry key="M15" value="236.0281357263503" />
+      <entry key="M30" value="271.42261780793683" />
+      <entry key="H1" value="294.2853885888913" />
+      <entry key="H2" value="307.45097728086597" />
+      <entry key="H4" value="314.5403832094933" />
+      <entry key="D1" value="320.7299076349572" />
+      <entry key="W1" value="321.8178862453188" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 8,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3MvdU3yjoy6i8HjqR48JWavajjN" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="1" id="Add" />
@@ -105,22 +105,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "develop",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;develop&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="software.ulpgc.katas.Main" />
